@@ -3,7 +3,7 @@
 > 自然相关财务信息披露自动化工作台 | Nature-related Financial Disclosure Tool
 
 [![GitHub stars](https://img.shields.io/github/stars/newversionparty-cn/-)](https://github.com/newversionparty-cn/-)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE-SCOPE.md)
 
 ## 项目简介
 
@@ -118,4 +118,4 @@ uvicorn main:app --reload --port 8000
 
 ---
 
-MIT License · 用爱开发，为地球所用
+自有代码采用 [MITNC-1.0](LICENSE)。第三方数据、地图、模板和历史版本的授权见[许可范围](LICENSE-SCOPE.md)。
